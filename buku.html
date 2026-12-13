@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Daftar Buku - BookSpace</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+    <script src="script.js" defer></script>
+</head>
+<body>
+    <header>
+        <div class="navbar">
+            <a href="index.html" class="logo">BookSpace</a>
+            <nav>
+                <a href="index.html">Home</a>
+                <a href="buku.html">Daftar Buku</a>
+                <a href="pembelian.html">Keranjang (<span class="jumlahKeranjang">0</span>)</a>
+            </nav>
+        </div>
+    </header>
+
+    <main class="container-section">
+        <p class="label">KOLEKSI BUKU</p>
+        <h1>Daftar Buku</h1>
+        <p class="deskripsi">Pilih buku yang ingin Anda beli.</p>
+
+        <div class="filter-area">
+            <input type="text" id="cariBuku" placeholder="Cari buku...">
+            <select id="filterKategori">
+                <option value="semua">Semua Kategori</option>
+                <option value="teknologi">Teknologi</option>
+                <option value="pendidikan">Pendidikan</option>
+                <option value="bisnis">Bisnis</option>
+            </select>
+        </div>
+
+        <div id="daftarBuku" class="product-grid"></div>
+    </main>
+
+    <footer><p>2026 BookSpace</p></footer>
+</body>
+</html>

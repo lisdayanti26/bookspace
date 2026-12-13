@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>BookSpace</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+    <script src="script.js" defer></script>
+</head>
+<body>
+    <header>
+        <div class="navbar">
+            <a href="index.html" class="logo">BookSpace</a>
+            <nav>
+                <a href="index.html">Home</a>
+                <a href="buku.html">Daftar Buku</a>
+                <a href="pembelian.html">Keranjang (<span class="jumlahKeranjang">0</span>)</a>
+            </nav>
+        </div>
+    </header>
+
+    <main class="container">
+        <section class="hero">
+            <div class="hero-content">
+                <p class="label">ONLINE BOOK STORE</p>
+                <h1>Temukan Buku Favoritmu dan Mulai Membaca</h1>
+                <p>Jelajahi berbagai pilihan buku menarik untuk menambah pengetahuan dan inspirasi.</p>
+                <a href="buku.html" class="btn">Lihat Katalog Buku</a>
+            </div>
+            <div class="hero-image">
+                <img src="https://images.unsplash.com/photo-1507842217343-583bb7270b66?auto=format&fit=crop&w=900&q=80" alt="Rak buku di perpustakaan">
+            </div>
+        </section>
+
+        <section class="section">
+            <div class="section-title">
+                <div>
+                    <p class="label">REKOMENDASI</p>
+                    <h2>Buku Pilihan</h2>
+                </div>
+                <a href="buku.html">Lihat Semua Buku</a>
+            </div>
+            <div id="bukuUnggulan" class="product-grid"></div>
+        </section>
+    </main>
+
+    <footer><p>2026 BookSpace</p></footer>
+</body>
+</html>
